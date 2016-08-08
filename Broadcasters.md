@@ -1,6 +1,6 @@
 Ekko comes with 3 broadcasters, Pusher, Redis and Logger. You can of course add your own broadcasters, check the [custom broadcasters page](https://github.com/Edwin-Luijten/ekko-bundle/wiki/Custom-broadcasters) on how to.
 
-For a broadcaster to be able to be used, it has to be tagged:
+For a broadcaster to be able to be used, it has to be tagged and implement the `EdwinLuijten\Ekko\Broadcasters\BroadcasterInterface`:
 ```yaml
 tags:
       - { name: "ekko.broadcaster", alias: "logger", default: true }
