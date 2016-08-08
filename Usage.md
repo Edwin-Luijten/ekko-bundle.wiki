@@ -26,7 +26,11 @@ class MyService
 
     public function helloWorld()
     {
+        // Calls broadcast on the default broadcaster
         $this->broadcastManager->broadcast(['my_channel'], 'my_event', ['message' => 'hello-world']);
+
+        // Calls broadcast on a specific broadcaster
+        $this->broadcastManager->connection('my-broadcaster')->broadcast(['my_channel'], 'my_event', ['message' => 'hello-world']);
     }
 }
 ```
