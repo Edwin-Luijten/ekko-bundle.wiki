@@ -131,7 +131,7 @@ $ composer require monolog/monolog
     arguments:
       - "@monolog.logger"
     tags:
-      - { name: "ekko.broadcaster", alias: "logger" }
+      - { name: "ekko.broadcaster", alias: "logger", default: true }
 
   my.service:
     class: Namespace\Of\MyService
