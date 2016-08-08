@@ -1,5 +1,3 @@
-# Broadcasters
-
 Ekko comes with 3 broadcasters, Pusher, Redis and Logger. You can of course add your own broadcasters, check the [custom broadcasters page](https://github.com/Edwin-Luijten/ekko-bundle/wiki/Custom-broadcasters) on how to.
 
 ### Pusher
