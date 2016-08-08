@@ -1,4 +1,5 @@
-Lets create a broadcaster for [Firebase](https://firebase.google.com/)
+Lets create a broadcaster for [Firebase](https://firebase.google.com/).
+In this example we will utelize the realtime database: [https://firebase.google.com/docs/database/](https://firebase.google.com/docs/database/)
 
 1. Start by creating a project in firebase.
 2. Add the firebase library for php
@@ -54,6 +55,11 @@ class FirebaseBroadcaster implements BroadcasterInterface
     public function getClient()
     {
         return $this->firebase;
+    }
+
+    public function __call($method, $arguments)
+    {
+        return call_user_func_array([$this->firebase, $method], $arguments);
     }
 }
 ```
