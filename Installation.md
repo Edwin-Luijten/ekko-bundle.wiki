@@ -30,3 +30,5 @@ class AppKernel extends Kernel
     // ...
 }
 ```
+
+Ekko comes with 3 broadcasters, Pusher, Redis and Logger. Check the [broadcasters page](https://github.com/Edwin-Luijten/ekko-bundle/wiki/Broadcasters) on how to use them.
