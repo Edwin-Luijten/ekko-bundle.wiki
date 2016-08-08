@@ -1,5 +1,15 @@
 Ekko comes with 3 broadcasters, Pusher, Redis and Logger. You can of course add your own broadcasters, check the [custom broadcasters page](https://github.com/Edwin-Luijten/ekko-bundle/wiki/Custom-broadcasters) on how to.
 
+For a broadcaster to be able to be used, it has to be tagged:
+```yaml
+tags:
+      - { name: "ekko.broadcaster", alias: "logger", default: true }
+```
+The name key must be `ekko.broadcaster`  
+The alias key must be a string, this will be used to configure the container alias.  
+The default key is optional, if set it will configure the broadcaster to be accessible as `ekko.broadcaster.default`.
+Also you won't have to add it manually as default.
+
 ### Pusher
 
 ### Prerequisites
