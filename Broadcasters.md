@@ -1,5 +1,7 @@
 # Broadcasters
 
+Ekko comes with 3 broadcasters, Pusher, Redis and Logger.
+
 ## Default broadcasters
 
 ### Pusher
